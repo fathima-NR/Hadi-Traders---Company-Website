@@ -1,0 +1,79 @@
+:root {
+  --navy: #0d1b3b;
+  --gold: #d4af37;
+  --white: #ffffff;
+  --hover-gradient: linear-gradient(90deg, #d4af37, #f5e6a3);
+}
+
+.cta-section {
+  background: linear-gradient(135deg, #d4af37 0%, #f5e6a3 100%);
+  padding: 80px 20px;
+
+
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  color: var(--navy);
+}
+
+.cta-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.cta-text h3 {
+  font-size: 32px;
+  font-weight: 700;
+    text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.cta-text p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.cta-button-wrapper {
+  text-align: center;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 15px 35px;
+  background: var(--navy);
+  color: var(--gold);
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: var(--white);
+  color: var(--navy);
+  transform: scale(1.05);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .cta-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cta-text h3 {
+    font-size: 28px;
+  }
+
+  .cta-text p {
+    font-size: 16px;
+  }
+
+  .cta-btn {
+    font-size: 15px;
+    padding: 12px 30px;
+  }
+}

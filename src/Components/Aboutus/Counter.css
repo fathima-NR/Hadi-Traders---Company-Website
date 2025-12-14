@@ -1,0 +1,237 @@
+:root {
+  --navy: #0d1b3b;
+  --gold: #d4af37;
+  --white: #ffffff;
+  --hover-gradient: linear-gradient(90deg, #d4af37, #f5e6a3);
+}
+
+/* ===== Counter Section ===== */
+.counter-section {
+  background: var(--white); /* Changed to white */
+  color: var(--navy); /* Text color changed to navy */
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+}
+
+/* ===== Floating Gold Blocks ===== */
+.gold-block {
+  position: absolute;
+  background: var(--gold);
+  opacity: 0.15; /* Slightly increased opacity for better visibility on white */
+  border-radius: 10px;
+  animation: float 6s ease-in-out infinite;
+}
+
+.block-1 {
+  width: 80px;
+  height: 80px;
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.block-2 {
+  width: 60px;
+  height: 60px;
+  top: 60%;
+  left: 80%;
+  animation-delay: 1.5s;
+}
+
+.block-3 {
+  width: 100px;
+  height: 100px;
+  top: 70%;
+  left: 15%;
+  animation-delay: 3s;
+}
+
+.block-4 {
+  width: 70px;
+  height: 70px;
+  top: 30%;
+  left: 85%;
+  animation-delay: 4.5s;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(180deg);
+  }
+}
+
+/* ===== Counters Row ===== */
+.counters-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== Counter Card ===== */
+.counter-card {
+  background: var(--navy); /* Changed to navy */
+  padding: 40px 20px;
+  border-radius: 15px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.2); /* Gold border */
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(13, 27, 59, 0.1); /* Added shadow for depth */
+}
+
+.counter-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 15px 40px rgba(13, 27, 59, 0.2);
+}
+
+.counter-card h3 {
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--gold); /* Gold numbers */
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.counter-card p {
+  font-size: 16px;
+  color: var(--white); /* White text on navy background */
+  margin: 0;
+  font-weight: 500;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 1200px) {
+  .counters-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  
+  .counter-card h3 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .counter-section {
+    padding: 60px 0;
+    min-height: 300px;
+  }
+  
+  .counters-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    width: 100%;
+  }
+  
+  .counter-card {
+    width: 100%;
+    max-width: 400px;
+    min-height: 140px;
+    padding: 30px 20px;
+    margin: 0 auto;
+    background: var(--navy); /* Ensure navy background on mobile */
+  }
+  
+  .counter-card h3 {
+    font-size: 32px;
+  }
+  
+  .counter-card p {
+    font-size: 15px;
+  }
+  
+  /* Gold blocks on mobile */
+  .gold-block {
+    opacity: 0.12; /* Adjusted for white background */
+  }
+  
+  .block-1 {
+    width: 50px;
+    height: 50px;
+    top: 10%;
+    left: 5%;
+  }
+  
+  .block-2 {
+    width: 40px;
+    height: 40px;
+    top: 70%;
+    left: 85%;
+  }
+  
+  .block-3 {
+    width: 60px;
+    height: 60px;
+    top: 80%;
+    left: 10%;
+  }
+  
+  .block-4 {
+    width: 45px;
+    height: 45px;
+    top: 20%;
+    left: 90%;
+  }
+}
+
+@media (max-width: 576px) {
+  .counter-section {
+    padding: 50px 0;
+  }
+  
+  .counter-card {
+    min-height: 120px;
+    padding: 25px 15px;
+    max-width: 350px;
+    background: var(--navy); /* Ensure navy background on small mobile */
+  }
+  
+  .counter-card h3 {
+    font-size: 28px;
+  }
+  
+  .counter-card p {
+    font-size: 14px;
+  }
+  
+  /* Further adjust gold blocks for very small screens */
+  .gold-block {
+    opacity: 0.1;
+  }
+  
+  .block-1 {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .block-2 {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .block-3 {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .block-4 {
+    width: 35px;
+    height: 35px;
+  }
+}
