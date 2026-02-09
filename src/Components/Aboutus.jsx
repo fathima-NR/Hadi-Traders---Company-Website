@@ -40,7 +40,7 @@ const AboutUs = ({ showButton = true }) => {
               whileInView={{ opacity: 1 }}
               transition={{ duration: 1, delay: 0.6 }}
             >
-              Established in <strong>2025</strong>, we are a trusted FMCG trading
+              We are a trusted FMCG trading
               company based in <strong>Ajman Free Zone, UAE</strong>. We
               specialize in offering high-quality, internationally sourced
               products to our global clientele.
